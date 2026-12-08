@@ -72,12 +72,14 @@ wheels = [
 [[package]]
 name = "classical-diffusion"
 version = "0.0.1"
-source = { git = "https://github.com/Matt-Ord/classical_diffusion#fa417f8ab32093c3e9ad4e856c7ec2dfb97c53ca" }
+source = { git = "https://github.com/Matt-Ord/classical_diffusion?branch=perf-pass#bbb58b1d0262cc44bec44e5471fcf67ac7e391cb" }
 dependencies = [
     { name = "diffrax" },
     { name = "jax" },
     { name = "matplotlib" },
     { name = "numpy" },
+    { name = "scipy" },
+    { name = "sparsax" },
     { name = "sympy" },
 ]
 
@@ -103,7 +105,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "classical-diffusion", git = "https://github.com/Matt-Ord/classical_diffusion" },
+    { name = "classical-diffusion", git = "https://github.com/Matt-Ord/classical_diffusion?branch=perf-pass" },
     { name = "jax", extras = ["cuda13"], specifier = ">=0.10.2" },
     { name = "pysr", specifier = ">=2.7.2" },
     { name = "torch", index = "https://download.pytorch.org/whl/cu128" },
@@ -1326,6 +1328,22 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/3f/f4/4a80cd6ef364b2e8b65b15816a843c0980f7a5a2b4dc701fc574952aa19f/soupsieve-2.7.tar.gz", hash = "sha256:ad282f9b6926286d2ead4750552c8a6142bc4c783fd66b0293547c8fe6ae126a", size = 103418, upload-time = "2025-04-20T18:50:08.518Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e7/9c/0e6afc12c269578be5c0c1c9f4b49a8d32770a080260c333ac04cc1c832d/soupsieve-2.7-py3-none-any.whl", hash = "sha256:6e60cc5c1ffaf1cebcc12e8188320b72071e922c2e897f737cadce79ad5d30c4", size = 36677, upload-time = "2025-04-20T18:50:07.196Z" },
+]
+
+[[package]]
+name = "sparsax"
+version = "0.12.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jax" },
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/98/c7/717a427ae460dc6970484afac260935cf8fd0f8d64c84d667b8f4d4efc55/sparsax-0.12.0.tar.gz", hash = "sha256:65bada4d41ebde71a616844c9808b5f8ecd3c17afd762cce15a7ab9988d9a80b", size = 170038, upload-time = "2026-11-07T03:27:33.621Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6e/fa/946359fb832be0648415eec9561b7968651059c5a4f1c2719a35fda45142/sparsax-0.12.0-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:fb284fa41bdfc5bf494acfc818d8b32c6ef6ce2eeb6f475c0fe80c93edc00f6f", size = 1497710, upload-time = "2026-11-07T03:27:15.487Z" },
+    { url = "https://files.pythonhosted.org/packages/67/86/697ec5dd8407ade9a5ba26e53226e6520a8a9c28a7bdda510c5ac59adaf5/sparsax-0.12.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4999034d5f35986ff138d087f21d2851e8c60fabf9f93bd647b5fbca08a0b6e6", size = 10590147, upload-time = "2026-11-07T03:27:17.232Z" },
+    { url = "https://files.pythonhosted.org/packages/30/d2/dc9b48a882802d48e38ed02be4f2f1938040939627bd74411ec7e7a285ef/sparsax-0.12.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:1168baddf797ad0e5aee6ec242f0f9aad229de08fb3a026ca2f3942b53183be6", size = 13639255, upload-time = "2026-11-07T03:27:19.718Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/e4/89d10d021e76b26848b8e5db078bd252b954d3d5f0fa8e6a1742507d1af5/sparsax-0.12.0-cp314-cp314-win_amd64.whl", hash = "sha256:288ce8d0def449ac696eccb5bc15b224dc39c2555177f1632859848c377c796d", size = 7862956, upload-time = "2026-11-07T03:27:22.357Z" },
 ]
 
 [[package]]

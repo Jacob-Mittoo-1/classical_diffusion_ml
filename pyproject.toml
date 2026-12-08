@@ -73,7 +73,7 @@ convention = "numpy"
 testpaths = ["tests"]
 
 [tool.uv.sources]
-classical-diffusion = { git = "https://github.com/Matt-Ord/classical_diffusion" }
+classical-diffusion = { git = "https://github.com/Matt-Ord/classical_diffusion", branch = "perf-pass" }
 torch = { index = "pytorch-cu128" }
 
 [[tool.uv.index]]

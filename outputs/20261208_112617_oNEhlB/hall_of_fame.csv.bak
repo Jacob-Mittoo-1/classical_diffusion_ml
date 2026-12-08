@@ -1,0 +1,11 @@
+Complexity,Loss,Equation
+1,5.5186575e-9,"0.00020195158"
+3,2.0821694e-15,"omega_well * 3.2850323e-5"
+5,1.8041596e-15,"(omega_well * 3.2843516e-5) + 4.773975e-8"
+7,1.1676976e-15,"((omega_well * -2.5066e-9) + 3.2869386e-5) * omega_well"
+9,2.539809e-16,"(omega_well * ((omega_well * -8.552442e-9) + 3.294843e-5)) + -2.302634e-7"
+11,2.5376374e-16,"((omega_well * 3.2949323e-5) + ((omega_well * -8.614964e-9) * omega_well)) + -2.331093e-7"
+15,1.4108931e-16,"(((((omega_well * -3.1697193e-12) * omega_well) * (omega_well * omega_well)) + 3.2877397e-5) * omega_well) + -9.060115e-8"
+17,1.4106197e-16,"(((((omega_well * (omega_well * omega_well)) - 0.7463621) * (omega_well * -3.1712402e-12)) + 3.2877397e-5) * omega_well) + -9.060115e-8"
+19,1.3578798e-16,"(((((omega_well * -2.672714e-13) * omega_well) * (((omega_well * omega_well) + omega_well) * omega_well)) + 3.28727e-5) * omega_well) + -7.533163e-8"
+21,1.354636e-16,"(((((((omega_well * (omega_well + -0.05967776)) + omega_well) * omega_well) * -2.672714e-13) * (omega_well * omega_well)) + 3.28727e-5) * omega_well) + -7.533163e-8"
